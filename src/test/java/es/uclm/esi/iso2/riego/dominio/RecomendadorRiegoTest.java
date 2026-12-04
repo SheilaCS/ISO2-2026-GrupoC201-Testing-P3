@@ -484,4 +484,18 @@ void drenajeFalsePorTemperatura() {
     assertFalse(
             recomendador.esDrenajeEmergencia(lectura));
 }
+
+@Test
+void riegoLigeroFalsePorHumedadMenorQue20() {
+
+    LecturaSensores lectura =
+            new LecturaSensores(
+                    15,
+                    30,
+                    false,
+                    LocalTime.of(10, 0));
+
+    assertFalse(
+            recomendador.esRiegoLigero(lectura));
+}
 }
