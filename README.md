@@ -3,6 +3,7 @@
 Problema 3 de la segunda parte del trabajo teórico de Ingeniería del Software II: **recomendación del ciclo de riego de invernaderos**.
 
 Enunciado: [docs/T2_ESP_2026-27v1.1.pdf](docs/T2_ESP_2026-27v1.1.pdf)
+Trabajo teórico: [https://github.com/SheilaCS/ISO2-2026-GrupoC201-Testing-P3/blob/0b9edba81ab547423a9939b5e189fac16003375b/docs/ISO2_2026_GrupoC201_Testing_P3.pdf]
 
 ## Reparto por pasos
 
